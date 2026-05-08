@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real-Time Touchless Web Interaction System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <h2>Real-Time Touchless Web Interaction System</h2>
+    <button id="startBtn">Start Camera</button>
+  </nav>
+
+  <section class="hero">
+    <div class="text-box">
+      <p class="tag">Touchless Website Control</p>
+      <h1>Control a website using your hand gestures.</h1>
+      <p class="description">
+        GesturePilot uses your webcam to recognize hand gestures such as swipe,
+        pinch, palm, and fist, then maps them to website actions.
+      </p>
+
+      <div class="status-card">
+        <h3>Current Gesture</h3>
+        <p id="gestureText">Camera not started</p>
+      </div>
+    </div>
+
+    <div class="camera-card">
+      <video id="webcam" autoplay playsinline></video>
+      <canvas id="canvas"></canvas>
+    </div>
+
+    <div class="demo-section">
+
+  <h2>Touchless Control Demo</h2>
+
+  <div class="cards">
+
+    <div class="demo-card active">
+      <span>01</span>
+      <h3>Navigate</h3>
+      <p>Swipe left or right to move between website sections.</p>
+      <button class="action-btn">Explore Navigation</button>
+    </div>
+
+    <div class="demo-card">
+      <span>02</span>
+      <h3>Select</h3>
+      <p>Pinch your fingers to activate the selected button.</p>
+      <button class="action-btn">Try Selection</button>
+    </div>
+
+    <div class="demo-card">
+      <span>03</span>
+      <h3>Control Mode</h3>
+      <p>Use gestures to activate, pause, and interact without touching the mouse.</p>
+      <button class="action-btn">Open Control Panel</button>
+    </div>
+
+  </div>
+
+  <p id="actionMessage">Swipe your hand to navigate between cards.</p>
+
+</div>
+
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
